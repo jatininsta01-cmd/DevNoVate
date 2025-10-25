@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    @apply bg-white;
+  }
+  
+  html.dark {
+    @apply bg-gray-900;
+  }
+
+  html.dark body {
+    @apply bg-gray-900 text-gray-100;
+  }
+
+  body {
+    @apply antialiased bg-white text-gray-900;
+  }
+}
+
+@layer components {
+  .glassmorphism {
+    @apply bg-white/30 dark:bg-gray-800/30 backdrop-blur-lg border border-white/20;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-600 to-primary-400 bg-clip-text text-transparent;
+  }
+}
